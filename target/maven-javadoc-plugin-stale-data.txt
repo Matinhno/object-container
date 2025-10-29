@@ -1,0 +1,52 @@
+-J-Duser.language=
+-J-Duser.country=
+@options
+@packages
+-encoding
+'UTF-8'
+-protected
+-source
+'11'
+-sourcepath
+'C:/Java/object-container/src/main/java'
+-author
+-bottom
+'Copyright &#169; 2025. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'C:/Java/object-container/target/reports/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'Object Container Lab 1.0.0 API'
+-linkoffline
+'https://docs.oracle.com/en/java/javase/11/docs/api' 'C:/Java/object-container/target/javadoc-bundle-options'
+-use
+-version
+-windowtitle
+'Object Container Lab 1.0.0 API'
+com.container.exceptions
+com.container
+C:\Java\object-container\src\main\java = 1761763963567
+C:\Java\object-container\target\reports\apidocs\allclasses-index.html = 1761778155712
+C:\Java\object-container\target\reports\apidocs\allpackages-index.html = 1761778155712
+C:\Java\object-container\target\reports\apidocs\copy.svg = 1761778155742
+C:\Java\object-container\target\reports\apidocs\element-list = 1761778155673
+C:\Java\object-container\target\reports\apidocs\help-doc.html = 1761778155732
+C:\Java\object-container\target\reports\apidocs\index-all.html = 1761778155732
+C:\Java\object-container\target\reports\apidocs\index.html = 1761778155702
+C:\Java\object-container\target\reports\apidocs\link.svg = 1761778155742
+C:\Java\object-container\target\reports\apidocs\member-search-index.js = 1761778155712
+C:\Java\object-container\target\reports\apidocs\module-search-index.js = 1761778155712
+C:\Java\object-container\target\reports\apidocs\overview-summary.html = 1761778155732
+C:\Java\object-container\target\reports\apidocs\overview-tree.html = 1761778155702
+C:\Java\object-container\target\reports\apidocs\package-search-index.js = 1761778155712
+C:\Java\object-container\target\reports\apidocs\script.js = 1761778155742
+C:\Java\object-container\target\reports\apidocs\search-page.js = 1761778155745
+C:\Java\object-container\target\reports\apidocs\search.html = 1761778155732
+C:\Java\object-container\target\reports\apidocs\search.js = 1761778155745
+C:\Java\object-container\target\reports\apidocs\serialized-form.html = 1761778155693
+C:\Java\object-container\target\reports\apidocs\stylesheet.css = 1761778155740
+C:\Java\object-container\target\reports\apidocs\tag-search-index.js = 1761778155722
+C:\Java\object-container\target\reports\apidocs\type-search-index.js = 1761778155712
